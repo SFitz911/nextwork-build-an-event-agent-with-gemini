@@ -1,0 +1,32 @@
+{
+ "title": "Planning a 30th birthday dinner (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Venues"
+  },
+  {
+   "say": "I'm planning my friend Tomas's 30th: 14 people, a Saturday in late March, Minneapolis, around 60 dollars a head including food, somewhere we can talk. I can't search maps from here, so list the kinds of venues to look for and the questions to ask each one, then compare these three made-up options: 'Northside Tap Room' (private room, 50/head, loud), 'Lago Trattoria' (long table, 65/head, quiet), 'Birch Supper Club' (minimum spend 1200, set menu)."
+  },
+  {
+   "heading": "Invitation"
+  },
+  {
+   "say": "We picked Lago Trattoria. Make a simple invitation card as an SVG (600x800) that fits an Italian trattoria feel. One svg code block."
+  },
+  {
+   "heading": "Full plan"
+  },
+  {
+   "say": "Write the event plan: a timeline from six weeks out to the night itself, a budget table for 14 people, and a checklist."
+  },
+  {
+   "heading": "When the restaurant falls through"
+  },
+  {
+   "say": "Lago just told us they're booked that night. Give me a Plan B that keeps the same budget and guest list, and say what changes in the timeline."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run.",
+ "artifacts": true
+}
